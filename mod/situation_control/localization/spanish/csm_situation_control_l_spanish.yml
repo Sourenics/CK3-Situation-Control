@@ -468,7 +468,7 @@
  csm_c_learned_new_language_important__3:0 "$catalyst_learned_new_language_important_desc$ #P (+3)#!"
  csm_c_new_building_in_city__3:0 "$catalyst_new_building_in_city_desc$ #P (+3)#!"
  csm_c_sign_truce_outside_war__3:0 "$catalyst_sign_truce_outside_war_desc$ #P (+3)#!"
- csm_c_improve_development_vassal_diff_faith_culture__1:0 "$catalyst_improve_development_vassal_diff_faith_culture_desc$ #P (+1)#!"
+ csm_c_improve_prosperity_vassal_diff_faith_culture__1:0 "$catalyst_improve_prosperity_vassal_diff_faith_culture_desc$ #P (+1)#!"
  csm_target_struggle_iberia_phase_compromise_1000:0 "\n#bold Objetivo:#! #V $struggle_iberia_phase_compromise$#! (necesita 1000 puntos)"
  csm_target_struggle_iberia_phase_opportunity_1000:0 "\n#bold Objetivo:#! #V $struggle_iberia_phase_opportunity$#! (necesita 1000 puntos)"
  csm.106.t:0 "$persian_struggle$"

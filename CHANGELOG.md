@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.2
+
+- Updated for CK3 1.21 (*Silk & Silver*). In the Iberian Struggle, the catalyst for improving the development of a county of a different faith or culture is now the 1.21 one for prosperity, with the same points. Without this update, that option did nothing and filled `error.log` with errors.
+- Every other catalyst, point value and phase was checked against 1.21 and is unchanged.
+
 ## 1.2.1
 
 - Fixed the catalyst pages overflowing the event window: with many catalysts, the last options (such as "Close") fell outside the window and the description was hidden.

@@ -17619,12 +17619,12 @@ csm.224 = {
 		trigger_event = csm.224
 	}
 	option = {
-		name = csm_c_improve_development_vassal_diff_faith_culture__1
+		name = csm_c_improve_prosperity_vassal_diff_faith_culture__1
 		trigger = { struggle:iberian_struggle = { is_struggle_phase = struggle_iberia_phase_opportunity }  }
 		set_variable = { name = csm_left value = var:csm_count }
 		while = {
 			limit = { var:csm_left > 0 }
-			struggle:iberian_struggle = { activate_struggle_catalyst = catalyst_improve_development_vassal_diff_faith_culture }
+			struggle:iberian_struggle = { activate_struggle_catalyst = catalyst_improve_prosperity_vassal_diff_faith_culture }
 			change_variable = { name = csm_left subtract = 1 }
 		}
 		remove_variable = csm_left
@@ -17931,12 +17931,12 @@ csm.227 = {
 		trigger_event = csm.227
 	}
 	option = {
-		name = csm_c_improve_development_vassal_diff_faith_culture__1
+		name = csm_c_improve_prosperity_vassal_diff_faith_culture__1
 		trigger = { struggle:iberian_struggle = { is_struggle_phase = struggle_iberia_phase_hostility }  }
 		set_variable = { name = csm_left value = var:csm_count }
 		while = {
 			limit = { var:csm_left > 0 }
-			struggle:iberian_struggle = { activate_struggle_catalyst = catalyst_improve_development_vassal_diff_faith_culture }
+			struggle:iberian_struggle = { activate_struggle_catalyst = catalyst_improve_prosperity_vassal_diff_faith_culture }
 			change_variable = { name = csm_left subtract = 1 }
 		}
 		remove_variable = csm_left

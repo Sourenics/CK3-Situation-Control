@@ -6,8 +6,8 @@ A Crusader Kings III mod that lets you steer the game's great situations and str
 
 Supported: **The Christian Church**, the **Dynastic Cycle**, the **Iberian Struggle** and the **Iranian Intermezzo**.
 
-- **Game version:** 1.20.x
-- **Mod version:** 1.2.1
+- **Game version:** 1.21.x
+- **Mod version:** 1.2.2
 - **Languages:** English and Spanish (other game languages show the English texts)
 - **Author:** [Sourenics](https://github.com/Sourenics)
 - **Steam Workshop:** [Situation Control](https://steamcommunity.com/sharedfiles/filedetails/?id=3814069460)
@@ -72,7 +72,7 @@ Please open an [issue](../../issues/new/choose) using the **Bug report** templat
    - **macOS:** `~/Documents/Paradox Interactive/Crusader Kings III/logs/error.log`
 
    The log is overwritten every time the game starts, so copy it right after the problem happens, before launching the game again. Ideally, reproduce the problem in a session with **only Situation Control enabled**.
-2. **The game version** (shown in the main menu, for example 1.20.0.3) and **the mod version**.
+2. **The game version** (shown in the main menu, for example 1.21.0) and **the mod version**.
 3. **Your active DLCs** and **your full mod list in load order**.
 4. **Which situation and phases** were involved (for example: The Christian Church, from Fragile Unity towards Concord).
 5. **Steps to reproduce:** what you clicked and what happened, compared to what you expected.
