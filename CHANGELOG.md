@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.3
+
+- Updated for CK3 1.21.1. The game no longer counts new buildings in castles and cities towards the Iberian Struggle, so the five options that fired those two catalysts are gone: Opportunity towards Hostility and towards Conciliation, Hostility towards Compromise, Compromise towards Opportunity and Conciliation towards Compromise. Without this update, those options added no points.
+- The other 55 Iberian Struggle options were checked against 1.21.1 and still match their phase and points. The catalysts and points of The Christian Church, the Dynastic Cycle and the Iranian Intermezzo are unchanged in 1.21.1.
+
 ## 1.2.2
 
 - Updated for CK3 1.21 (*Silk & Silver*). In the Iberian Struggle, the catalyst for improving the development of a county of a different faith or culture is now the 1.21 one for prosperity, with the same points. Without this update, that option did nothing and filled `error.log` with errors.

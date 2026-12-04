@@ -17295,18 +17295,6 @@ csm.221 = {
 		trigger_event = csm.221
 	}
 	option = {
-		name = csm_c_new_building_in_castle__3
-		trigger = { struggle:iberian_struggle = { is_struggle_phase = struggle_iberia_phase_opportunity }  }
-		set_variable = { name = csm_left value = var:csm_count }
-		while = {
-			limit = { var:csm_left > 0 }
-			struggle:iberian_struggle = { activate_struggle_catalyst = catalyst_new_building_in_castle }
-			change_variable = { name = csm_left subtract = 1 }
-		}
-		remove_variable = csm_left
-		trigger_event = csm.221
-	}
-	option = {
 		name = csm_c_win_any_war_within_the_region__3
 		trigger = { struggle:iberian_struggle = { is_struggle_phase = struggle_iberia_phase_opportunity }  }
 		set_variable = { name = csm_left value = var:csm_count }
@@ -17589,18 +17577,6 @@ csm.224 = {
 		while = {
 			limit = { var:csm_left > 0 }
 			struggle:iberian_struggle = { activate_struggle_catalyst = catalyst_learned_new_language_important }
-			change_variable = { name = csm_left subtract = 1 }
-		}
-		remove_variable = csm_left
-		trigger_event = csm.224
-	}
-	option = {
-		name = csm_c_new_building_in_city__3
-		trigger = { struggle:iberian_struggle = { is_struggle_phase = struggle_iberia_phase_opportunity }  }
-		set_variable = { name = csm_left value = var:csm_count }
-		while = {
-			limit = { var:csm_left > 0 }
-			struggle:iberian_struggle = { activate_struggle_catalyst = catalyst_new_building_in_city }
 			change_variable = { name = csm_left subtract = 1 }
 		}
 		remove_variable = csm_left
@@ -17907,18 +17883,6 @@ csm.227 = {
 		trigger_event = csm.227
 	}
 	option = {
-		name = csm_c_new_building_in_city__3
-		trigger = { struggle:iberian_struggle = { is_struggle_phase = struggle_iberia_phase_hostility }  }
-		set_variable = { name = csm_left value = var:csm_count }
-		while = {
-			limit = { var:csm_left > 0 }
-			struggle:iberian_struggle = { activate_struggle_catalyst = catalyst_new_building_in_city }
-			change_variable = { name = csm_left subtract = 1 }
-		}
-		remove_variable = csm_left
-		trigger_event = csm.227
-	}
-	option = {
 		name = csm_c_sign_truce_outside_war__3
 		trigger = { struggle:iberian_struggle = { is_struggle_phase = struggle_iberia_phase_hostility }  }
 		set_variable = { name = csm_left value = var:csm_count }
@@ -18127,18 +18091,6 @@ csm.229 = {
 		trigger_event = csm.229
 	}
 	option = {
-		name = csm_c_new_building_in_castle__3
-		trigger = { struggle:iberian_struggle = { is_struggle_phase = struggle_iberia_phase_compromise }  }
-		set_variable = { name = csm_left value = var:csm_count }
-		while = {
-			limit = { var:csm_left > 0 }
-			struggle:iberian_struggle = { activate_struggle_catalyst = catalyst_new_building_in_castle }
-			change_variable = { name = csm_left subtract = 1 }
-		}
-		remove_variable = csm_left
-		trigger_event = csm.229
-	}
-	option = {
 		name = csm_c_win_any_war_within_the_region__3
 		trigger = { struggle:iberian_struggle = { is_struggle_phase = struggle_iberia_phase_compromise }  }
 		set_variable = { name = csm_left value = var:csm_count }
@@ -18329,18 +18281,6 @@ csm.231 = {
 		while = {
 			limit = { var:csm_left > 0 }
 			struggle:iberian_struggle = { activate_struggle_catalyst = catalyst_gain_claim_on_title_fp2 }
-			change_variable = { name = csm_left subtract = 1 }
-		}
-		remove_variable = csm_left
-		trigger_event = csm.231
-	}
-	option = {
-		name = csm_c_new_building_in_castle__3
-		trigger = { struggle:iberian_struggle = { is_struggle_phase = struggle_iberia_phase_conciliation }  }
-		set_variable = { name = csm_left value = var:csm_count }
-		while = {
-			limit = { var:csm_left > 0 }
-			struggle:iberian_struggle = { activate_struggle_catalyst = catalyst_new_building_in_castle }
 			change_variable = { name = csm_left subtract = 1 }
 		}
 		remove_variable = csm_left
